@@ -24,7 +24,7 @@ PROCESSED_STATS = ROOT / "data" / "processed" / "stats.json"
 OUT_DOCX = PAPER_DIR / "PamojaRAG_课程论文_黄思桦.docx"
 LOGO = FIG_DIR / "scau_logo.png"
 
-GITHUB_URL = "https://github.com/<username>/pamoja-rag"
+GITHUB_URL = "https://github.com/May712-hzx/pamoja-rag"
 TITLE = "PamojaRAG：面向低资源语言的检索增强推理系统"
 SUBTITLE = "——融合少样本特征校准与 A*/MCTS 路径搜索"
 

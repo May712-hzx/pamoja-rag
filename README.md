@@ -3,7 +3,7 @@
 > **一句话介绍**：PamojaRAG 是一个面向低资源语言（斯瓦希里语）的 CPU 端检索增强推理系统，把**少样本特征校准**（融合权重、对角度量、列表排序读者、边际置信度）与段落证据图上的 **A\*/MCTS 路径搜索**组合为一条可复现的问答流水线，无需 GPU 即可在真实基准上完成对比实验、消融与人工盲评。
 
 - 仓库名：`pamoja-rag`
-- 仓库地址：`https://github.com/<username>/pamoja-rag`（待创建后替换）
+- 仓库地址：`https://github.com/May712-hzx/pamoja-rag`
 - 课程论文：[`paper/PamojaRAG_课程论文_黄思桦.docx`](paper/PamojaRAG_课程论文_黄思桦.docx)
 - 运行环境：Windows / Linux / macOS，纯 CPU（本文全部结果在 Windows 11、8 逻辑线程 CPU、Python 3.13 上得到）
 
