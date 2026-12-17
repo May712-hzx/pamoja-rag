@@ -1,0 +1,46 @@
+{
+  "tydi_sw": {
+    "benchmark": "tydi_sw",
+    "corpus_total": 1597,
+    "corpus_by_split": {
+      "test": 357,
+      "calibration": 240,
+      "distractor": 1000
+    },
+    "corpus_unique_titles": 1163,
+    "calibration_questions": 426,
+    "test_questions": 499,
+    "calibration_test_title_overlap": 0,
+    "calibration_test_passage_overlap": 0,
+    "test_qtypes": {
+      "when": 190,
+      "what": 170,
+      "count": 44,
+      "where": 50,
+      "who": 44,
+      "why": 1
+    }
+  },
+  "afriqa_sw": {
+    "benchmark": "afriqa_sw",
+    "corpus_total": 1289,
+    "corpus_by_split": {
+      "gold": 289,
+      "distractor": 1000
+    },
+    "calibration_questions": 80,
+    "test_questions": 215,
+    "test_span_eval_questions": 183,
+    "calibration_span_eval_questions": 72,
+    "calibration_test_title_overlap": 0,
+    "calibration_test_passage_overlap": 0,
+    "test_qtypes": {
+      "who": 50,
+      "count": 23,
+      "what": 81,
+      "where": 14,
+      "when": 46,
+      "how": 1
+    }
+  }
+}

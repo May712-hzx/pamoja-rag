@@ -1,0 +1,36 @@
+{
+  "benchmark": "afriqa_sw",
+  "config": {
+    "name": "hybrid",
+    "retrieval": "hybrid",
+    "search_mode": "none",
+    "reader": "heuristic",
+    "calibration_k": 0,
+    "use_whitening": false,
+    "use_metric": true,
+    "use_fusion": true,
+    "metric_temperature": 0.08,
+    "metric_l2": 0.08,
+    "fusion_temperature": 2.0,
+    "fusion_l2": 0.35,
+    "fusion_prior": [
+      0.1,
+      0.9,
+      0.05,
+      0.2
+    ],
+    "reader_l2": 4.0,
+    "reader_clip": 4.0,
+    "path_prior_blend": 0.5
+  },
+  "k_used": 0,
+  "calibration_qids": [],
+  "whitening_dim": 237,
+  "whitening_explained": 0.900608592226886,
+  "fit_calibrators_seconds": 0.03892209997866303,
+  "reader": {
+    "mode": "heuristic"
+  },
+  "fit_reader_seconds": 9.000010322779417e-06,
+  "total_fit_seconds": 0.03901549999136478
+}

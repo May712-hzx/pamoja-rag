@@ -1,0 +1,10 @@
+{
+  "n_items": 24,
+  "seed": 2026,
+  "baseline_id": "dense",
+  "system_id": "pamoja_full",
+  "benchmarks": [
+    "afriqa_sw",
+    "tydi_sw"
+  ]
+}

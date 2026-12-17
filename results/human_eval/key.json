@@ -1,0 +1,292 @@
+{
+  "tydi_sw-001": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0012",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "22 Agosti 1994",
+    "baseline_answer": "Yusuph Kilungi (amezaliwa 3 Oktoba,1991",
+    "gold_answers": [
+      "1991"
+    ]
+  },
+  "tydi_sw-002": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0039",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "1940",
+    "baseline_answer": "Tangu 1945 alikuwa raia wa Marekani",
+    "gold_answers": [
+      "1940"
+    ]
+  },
+  "tydi_sw-003": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0087",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "17, Kroos",
+    "baseline_answer": "Toni Kroos (aliyezaliwa",
+    "gold_answers": [
+      "kiungo"
+    ]
+  },
+  "tydi_sw-004": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0176",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Limegawanywa",
+    "baseline_answer": "mito mikuu katika kaunti",
+    "gold_answers": [
+      "Nyandarua"
+    ]
+  },
+  "tydi_sw-005": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0179",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Zelewski (13 Machi 1854 - 1891",
+    "baseline_answer": "Emil von Zelewski (13",
+    "gold_answers": [
+      "1854"
+    ]
+  },
+  "tydi_sw-006": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0183",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Geoffrey Geturo",
+    "baseline_answer": "William Griffin  (alizaliwa Eldoret",
+    "gold_answers": [
+      "Kenya"
+    ]
+  },
+  "tydi_sw-007": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0230",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Milima Atlantika",
+    "baseline_answer": "Spishi mbili za Afrika",
+    "gold_answers": [
+      "faru mweupe (white rhinoceros) na faru mweusi (black rhinoceros)",
+      "faru mweupe (white rhinoceros) na faru mweusi (black rhinoceros"
+    ]
+  },
+  "tydi_sw-008": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0314",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Seine",
+    "baseline_answer": "Mnara huu ulijengwa",
+    "gold_answers": [
+      "geti la Maonyesho ya Dunia"
+    ]
+  },
+  "tydi_sw-009": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0319",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Nalondo",
+    "baseline_answer": "Moses Masika Wetangula",
+    "gold_answers": [
+      "cha Nairobi",
+      "Chuo Kikuu cha Nairobi"
+    ]
+  },
+  "tydi_sw-010": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0394",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Kiserbia",
+    "baseline_answer": "Republika Srbija",
+    "gold_answers": [
+      "Ulaya"
+    ]
+  },
+  "tydi_sw-011": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0413",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "KCSE",
+    "baseline_answer": "KCPE vilianzishwa nchini Kenya",
+    "gold_answers": [
+      "1985"
+    ]
+  },
+  "tydi_sw-012": {
+    "benchmark": "tydi_sw",
+    "qid": "ty-test-q0415",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Johannesburg",
+    "baseline_answer": "Johannesburg",
+    "gold_answers": [
+      "Kingston"
+    ]
+  },
+  "afriqa_sw-013": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0019",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "1896, India",
+    "baseline_answer": "diamond-producing country",
+    "gold_answers": [
+      "South Africa"
+    ]
+  },
+  "afriqa_sw-014": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0030",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "2003",
+    "baseline_answer": "2009 debt standstill, Nakheel",
+    "gold_answers": [
+      "2003"
+    ]
+  },
+  "afriqa_sw-015": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0032",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "11 studio albums",
+    "baseline_answer": "11 studio albums",
+    "gold_answers": [
+      "seven"
+    ]
+  },
+  "afriqa_sw-016": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0045",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "1928",
+    "baseline_answer": "WRGB",
+    "gold_answers": [
+      "W3XK"
+    ]
+  },
+  "afriqa_sw-017": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0057",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Nipe Asali",
+    "baseline_answer": "Kwanza Jiulize\", \"Tafuta",
+    "gold_answers": [
+      "I'm Sprung"
+    ]
+  },
+  "afriqa_sw-018": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0058",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "O2",
+    "baseline_answer": "O2",
+    "gold_answers": [
+      "O2"
+    ]
+  },
+  "afriqa_sw-019": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0068",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Georgetown",
+    "baseline_answer": "Donald Rodney",
+    "gold_answers": [
+      "three"
+    ]
+  },
+  "afriqa_sw-020": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0091",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "1794",
+    "baseline_answer": "1794",
+    "gold_answers": [
+      "1794"
+    ]
+  },
+  "afriqa_sw-021": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0112",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Congolese",
+    "baseline_answer": "now Rwanda",
+    "gold_answers": [
+      "Grégoire Kayibanda"
+    ]
+  },
+  "afriqa_sw-022": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0145",
+    "pamoja_side": "B",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "1994",
+    "baseline_answer": "Snoop Lion),[note 1",
+    "gold_answers": [
+      "1992"
+    ]
+  },
+  "afriqa_sw-023": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0180",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "Cambodia",
+    "baseline_answer": "Cambodia",
+    "gold_answers": [
+      "Phnom Penh"
+    ]
+  },
+  "afriqa_sw-024": {
+    "benchmark": "afriqa_sw",
+    "qid": "af-test-q0214",
+    "pamoja_side": "A",
+    "pamoja_model": "pamoja_full",
+    "baseline_model": "dense",
+    "pamoja_answer": "1879",
+    "baseline_answer": "1879",
+    "gold_answers": [
+      "1879"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "benchmark": "tydi_sw",
+  "config": {
+    "name": "pamoja_heuristic_reader",
+    "retrieval": "calibrated",
+    "search_mode": "astar+mcts",
+    "reader": "heuristic",
+    "calibration_k": 32,
+    "use_whitening": false,
+    "use_metric": true,
+    "use_fusion": true,
+    "metric_temperature": 0.08,
+    "metric_l2": 0.08,
+    "fusion_temperature": 2.0,
+    "fusion_l2": 0.35,
+    "fusion_prior": [
+      0.1,
+      0.9,
+      0.05,
+      0.2
+    ],
+    "reader_l2": 4.0,
+    "reader_clip": 4.0,
+    "path_prior_blend": 0.5
+  },
+  "k_used": 32,
+  "calibration_qids": [
+    "ty-cal-q0247",
+    "ty-cal-q0144",
+    "ty-cal-q0118",
+    "ty-cal-q0097",
+    "ty-cal-q0035",
+    "ty-cal-q0050",
+    "ty-cal-q0117",
+    "ty-cal-q0060",
+    "ty-cal-q0074",
+    "ty-cal-q0139",
+    "ty-cal-q0268",
+    "ty-cal-q0413",
+    "ty-cal-q0007",
+    "ty-cal-q0119",
+    "ty-cal-q0314",
+    "ty-cal-q0239",
+    "ty-cal-q0217",
+    "ty-cal-q0145",
+    "ty-cal-q0071",
+    "ty-cal-q0135",
+    "ty-cal-q0169",
+    "ty-cal-q0339",
+    "ty-cal-q0092",
+    "ty-cal-q0080",
+    "ty-cal-q0076",
+    "ty-cal-q0403",
+    "ty-cal-q0414",
+    "ty-cal-q0255",
+    "ty-cal-q0010",
+    "ty-cal-q0150",
+    "ty-cal-q0375",
+    "ty-cal-q0346"
+  ],
+  "whitening_dim": 223,
+  "whitening_explained": 0.9002367235438595,
+  "metric": {
+    "temperature": 0.08,
+    "l2": 0.08,
+    "initial_loss": 2.521405381640055,
+    "final_loss": 2.514968903872453,
+    "weight_min": 0.9632861018180847,
+    "weight_max": 1.0416501760482788,
+    "weight_mean": 1.0001051425933838,
+    "effective_dims": 0.0
+  },
+  "metric_space": "raw",
+  "fusion_channels": [
+    "bm25_z",
+    "dense_z",
+    "rrf_bm25",
+    "rrf_dense"
+  ],
+  "fusion_weights": [
+    0.0,
+    0.5216179490089417,
+    0.043836433440446854,
+    0.19807127118110657
+  ],
+  "fusion_prior": [
+    0.1,
+    0.9,
+    0.05,
+    0.2
+  ],
+  "fusion_fitted": true,
+  "fit_calibrators_seconds": 0.283369099983247,
+  "reader": {
+    "mode": "heuristic"
+  },
+  "fit_reader_seconds": 7.399998139590025e-06,
+  "total_fit_seconds": 0.2833784999966156
+}

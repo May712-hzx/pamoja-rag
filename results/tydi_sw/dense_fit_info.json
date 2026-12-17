@@ -1,0 +1,36 @@
+{
+  "benchmark": "tydi_sw",
+  "config": {
+    "name": "dense",
+    "retrieval": "dense",
+    "search_mode": "none",
+    "reader": "heuristic",
+    "calibration_k": 0,
+    "use_whitening": false,
+    "use_metric": true,
+    "use_fusion": true,
+    "metric_temperature": 0.08,
+    "metric_l2": 0.08,
+    "fusion_temperature": 2.0,
+    "fusion_l2": 0.35,
+    "fusion_prior": [
+      0.1,
+      0.9,
+      0.05,
+      0.2
+    ],
+    "reader_l2": 4.0,
+    "reader_clip": 4.0,
+    "path_prior_blend": 0.5
+  },
+  "k_used": 0,
+  "calibration_qids": [],
+  "whitening_dim": 223,
+  "whitening_explained": 0.9002367235438595,
+  "fit_calibrators_seconds": 3.509997623041272e-05,
+  "reader": {
+    "mode": "heuristic"
+  },
+  "fit_reader_seconds": 1.0799994925037026e-05,
+  "total_fit_seconds": 4.7299981815740466e-05
+}
