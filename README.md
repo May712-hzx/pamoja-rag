@@ -4,7 +4,6 @@
 
 - 仓库名：`pamoja-rag`
 - 仓库地址：`https://github.com/May712-hzx/pamoja-rag`
-- 课程论文：[`paper/PamojaRAG_课程论文_黄思桦.docx`](paper/PamojaRAG_课程论文_黄思桦.docx)
 - 运行环境：Windows / Linux / macOS，纯 CPU（本文全部结果在 Windows 11、8 逻辑线程 CPU、Python 3.13 上得到）
 
 ---
@@ -182,11 +181,6 @@ python -m pamoja_rag.cli figures
 python -m pamoja_rag.cli human-eval make        # 由测试记录生成 24 条匿名 A/B 样本
 python -m pamoja_rag.cli human-eval serve       # 打开 http://127.0.0.1:5057/ 完成盲评
 python -m pamoja_rag.cli human-eval summarize   # 汇总；无标注时返回 no_annotations
-
-# 6) 单元测试与论文构建
-python -m unittest discover -s tests -v
-python scripts/build_paper.py                   # 生成 paper/PamojaRAG_课程论文_黄思桦.docx
-```
 
 > 提示：`models/` 与 `artifacts/cache/` 被 `.gitignore` 忽略；首次运行会重新计算嵌入（TyDiQA-SW 全量嵌入约需数分钟），随后主实验、K 敏感性与可靠性实验复用本地缓存。
 
